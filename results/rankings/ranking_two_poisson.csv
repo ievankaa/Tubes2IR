@@ -1,0 +1,101 @@
+query_id,rank,doc_id,score,title
+1,1,51,79.413259,theory of aircraft structural models subjected to aerodynamic heating and external loads .
+1,2,56,41.170631,an analysis of the applicability of the hypersonic similarity law to the study of the flow about bodies of revolution at zero angle of attack .
+1,3,12,31.622653,some structural and aerelastic considerations of high speed flight .
+1,4,13,30.447128,similarity laws for stressing heated wings .
+1,5,184,30.401877,scale models for thermo-aeroelastic research .
+1,6,158,11.844854,temperature charts for induction and constant temperature heating .
+1,7,29,11.400326,a simple model study of transient temperature and thermal stress distribution due to aerodynamic heating .
+1,8,82,10.223330,theoretical investigation of the ablation of a glass-type heat protection shield of varied material properties at the stagnation point of a re-entering irbm .
+1,9,193,9.795498,a study of inviscid flow about air foils at high supersonic speeds .
+1,10,14,9.723904,piston theory - a new aerodynamic tool for the aeroelastician .
+2,1,12,77.520881,some structural and aerelastic considerations of high speed flight .
+2,2,51,64.819480,theory of aircraft structural models subjected to aerodynamic heating and external loads .
+2,3,14,24.799386,piston theory - a new aerodynamic tool for the aeroelastician .
+2,4,100,19.161074,vibration isolation of aircraft power plants .
+2,5,92,16.036085,the analysis of redundant structures by the use of high-speed digital computers .
+2,6,141,13.131586,free-flight techniques for high speed aerodynamic research .
+2,7,156,10.391161,the effect of shallow water on wave resistance .
+2,8,82,9.332300,theoretical investigation of the ablation of a glass-type heat protection shield of varied material properties at the stagnation point of a re-entering irbm .
+2,9,184,9.215959,scale models for thermo-aeroelastic research .
+2,10,114,6.950790,response of plates to a decaying and convecting randon pressure field .
+3,1,144,158.029675,heat flow in composite slabs .
+3,2,91,151.530344,periodic temperature distribution in a two-layer composite slab .
+3,3,90,123.460879,periodic temperature distributions in a two-layer composite slab .
+3,4,5,117.418774,one-dimensional transient heat conduction into a double-layer slab subjected to a linear heat input for a small time internal .
+3,5,6,85.253042,one-dimensional transient heat flow in a multilayer slab .
+3,6,158,20.887520,temperature charts for induction and constant temperature heating .
+3,7,181,20.790595,some problems on heat conduction in stratiform bodies .
+3,8,51,12.821856,theory of aircraft structural models subjected to aerodynamic heating and external loads .
+3,9,49,12.539745,temperature and velocity profiles in the compressible laminar boundary layer with arbitrary distribution of surface temperature .
+3,10,101,11.293729,laminar heat transfer over blunt-nosed bodies at hypersonic flight speeds .
+4,1,166,190.267465,flow of chemically reacting gas mixtures .
+4,2,185,165.444900,some possibilities of using gas mixtures other than in aerodynamic research .
+4,3,193,20.534737,a study of inviscid flow about air foils at high supersonic speeds .
+4,4,110,19.354665,dynamics of a dissociating gas .
+4,5,160,18.099052,approximate analytical solutions for hypersonic flow past slender power-law bodies .
+4,6,167,17.705666,linearized flow of a dissociating gas .
+4,7,24,11.117899,theory of stagnation point heat transfer in dissociated air .
+4,8,28,6.869395,a note on the explosion solution of sedov with application to the newtonian theory of unsteady hypersonic flow .
+4,9,73,6.008712,investigation of the stability of the laminar boundary layer in a compressible fluid .
+4,10,103,2.777944,theory of mixing and chemical reaction in the opposed jet diffusion flame .
+6,1,128,54.579568,effects of free stream vorticity on the behaviour of a viscous boundary layer .
+6,2,130,47.974570,the behaviour of non-linear systems .
+6,3,131,25.374470,two-dimensional jet mixing of a compressible fluid .
+6,4,97,22.345191,a mixing theory for the interaction between dissipative flows and nearly isentropic streams .
+6,5,189,21.378968,experimental investigation of base pressure on blunt-trailing-edge wings of supersonic velocities .
+6,6,89,19.531693,"an investigation of separated flows, part i: the pressure field ."
+6,7,193,17.974366,a study of inviscid flow about air foils at high supersonic speeds .
+6,8,187,17.409825,investigation of separated flows in supersonic and subsonic streams with emphasis on the effect of transition .
+6,9,72,14.705621,boundary layer behind shock or thin expansion wave moving into stationary fluid .
+6,10,160,14.038161,approximate analytical solutions for hypersonic flow past slender power-law bodies .
+7,1,57,146.425615,applicability of the hypersonic similarity rule to pressure distributions which include the effects of rotation for bodies of revolution at zero angle of attack .
+7,2,56,134.449487,an analysis of the applicability of the hypersonic similarity law to the study of the flow about bodies of revolution at zero angle of attack .
+7,3,189,102.815868,experimental investigation of base pressure on blunt-trailing-edge wings of supersonic velocities .
+7,4,122,75.623030,a simplified approximate method for the calculation of the pressure around conical bodies of arbitrary shape in supersonic and hypersonic flow .
+7,5,197,73.107041,pressure distributions on three bodies of revolution to determine the effect of reynolds number up to and including the transonic speed range .
+7,6,124,70.316480,a summary of the supersonic pressure drag of bodies of revolution .
+7,7,174,68.195172,investigation at supersonic speeds of the effects of jet mach number and divergence angle of the nozzle upon the pressure of the base annulus of a body of revolution .
+7,8,48,63.102722,supersonic flow at the surface of a circular cone at angle of attack .
+7,9,58,48.873900,pressure measurements on sharp and blunt 5 and 15 half-angle cones at mach number 3.86 and angles of attack to 100 .
+7,10,32,42.230831,the dynamic motion of a missile descending through the atmosphere .
+8,1,122,92.240353,a simplified approximate method for the calculation of the pressure around conical bodies of arbitrary shape in supersonic and hypersonic flow .
+8,2,160,63.932097,approximate analytical solutions for hypersonic flow past slender power-law bodies .
+8,3,197,43.920570,pressure distributions on three bodies of revolution to determine the effect of reynolds number up to and including the transonic speed range .
+8,4,25,38.735561,inviscid hypersonic flow over blunt-nosed slender bodies .
+8,5,56,32.749256,an analysis of the applicability of the hypersonic similarity law to the study of the flow about bodies of revolution at zero angle of attack .
+8,6,189,31.351801,experimental investigation of base pressure on blunt-trailing-edge wings of supersonic velocities .
+8,7,146,29.600098,supersonic flow past slender bodies with discontinuous profile slope .
+8,8,193,26.784278,a study of inviscid flow about air foils at high supersonic speeds .
+8,9,174,24.408669,investigation at supersonic speeds of the effects of jet mach number and divergence angle of the nozzle upon the pressure of the base annulus of a body of revolution .
+8,10,173,24.372625,the effect of a central jet on the base pressure of a cylindrical afterbody in a supersonic stream .
+9,1,45,56.558711,"an investigation of separated flows, part ii: flow in the cavity and heat transfer ."
+9,2,123,43.834009,the downstream influence of mass transfer at the nose of a slender cone .
+9,3,49,42.552361,temperature and velocity profiles in the compressible laminar boundary layer with arbitrary distribution of surface temperature .
+9,4,101,40.789219,laminar heat transfer over blunt-nosed bodies at hypersonic flight speeds .
+9,5,193,34.355369,a study of inviscid flow about air foils at high supersonic speeds .
+9,6,21,34.054920,on heat transfer in slip flow .
+9,7,37,30.856072,a new technique for investigating heat transfer and surface phenomena under hypersonic flow conditions .
+9,8,22,30.780804,on slip-flow heat transfer to a flat plate .
+9,9,135,30.309875,the calculation of wall shearing stress from heat-transfer measurements in compressible flows .
+9,10,144,27.315990,heat flow in composite slabs .
+11,1,64,53.403111,unsteady oblique interaction of a shock wave with plane disturbances .
+11,2,72,44.859261,boundary layer behind shock or thin expansion wave moving into stationary fluid .
+11,3,28,32.983084,a note on the explosion solution of sedov with application to the newtonian theory of unsteady hypersonic flow .
+11,4,160,32.350739,approximate analytical solutions for hypersonic flow past slender power-law bodies .
+11,5,110,26.694532,dynamics of a dissociating gas .
+11,6,20,24.919297,generalised-newtonian theory .
+11,7,62,19.268344,similar solutions for the compressible laminar boundary layer with heat transfer and pressure gradient .
+11,8,65,13.555370,convection of a pattern of vorticity through a shock wave .
+11,9,156,11.698537,the effect of shallow water on wave resistance .
+11,10,147,11.528939,supersonic flow past slender pointed wings with ?similar? cross sections at zero lift .
+12,1,34,113.882000,constant-temperature magneto-gasdynamic channel flow .
+12,2,86,81.149026,inviscid-incompressible flow theory of static peripheral jets in proximity to the ground .
+12,3,33,75.358981,the prospects for magneto-aerodynamics .
+12,4,112,74.323455,steady motion of conducting fluids in pipes under transverse magnetic fields .
+12,5,77,24.991918,a comparative analysis of the performance of long range hypervelocity vehicles .
+12,6,172,19.193450,some aerodynamic considerations of nozzle afterbody combination .
+12,7,82,18.606016,theoretical investigation of the ablation of a glass-type heat protection shield of varied material properties at the stagnation point of a re-entering irbm .
+12,8,94,17.826563,the transverse curvature effect in compressible axially symmetric laminar boundary layer flow .
+12,9,193,16.387457,a study of inviscid flow about air foils at high supersonic speeds .
+12,10,97,14.455709,a mixing theory for the interaction between dissipative flows and nearly isentropic streams .
