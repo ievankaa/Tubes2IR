@@ -41,8 +41,7 @@ probabilistic_ir_project/
 |       |-- two_poisson.py
 |       |-- bm25.py
 |       `-- bm10.py
-|-- laporan.docx
-|-- laporan_revisi.docx
+|-- laporan.pdf
 `-- README.md
 
 
@@ -156,12 +155,3 @@ results/rankings/ranking_bm10.csv
 
 Ringkasan evaluasi tersimpan di:
 results/evaluation_summary.csv
-
-## Catatan Pengumpulan
-File `laporan.docx` harus disave menjadi pdf dulu
-Sebelum dikumpulkan ke MS Teams, kelompok tetap perlu:
-1. Mengisi nama dan NIM anggota pada laporan revisi.
-2. Mengisi link kode sumber dan link video screencast.
-3. Mengekspor laporan revisi ke PDF.
-4. Merekam video screencast maksimal 15 menit dengan voice-over ketiga anggota.
-5. Memastikan file ZIP tidak menyertakan `__pycache__` atau file cache lokal.
